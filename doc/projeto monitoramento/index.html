@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Painel de Monitoramento de Projetos em Tempo Real" />
+  <title>Painel de Monitoramento de Projetos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ====================================================================
+       HEADER / BARRA SUPERIOR
+       ==================================================================== -->
+  <header class="header">
+    <div class="header-container">
+      <div class="header-titulo">
+        <h1 class="titulo">📊 Painel de Monitoramento de Projetos</h1>
+        <p class="subtitulo">Acompanhamento em Tempo Real</p>
+      </div>
+
+      <div class="header-botoes">
+        <button class="btn btn-pausar" aria-label="Pausar atualização automática">
+          ⏸️ Pausar
+        </button>
+        <button class="btn btn-retomar" style="display: none;" aria-label="Retomar atualização automática">
+          ▶️ Retomar
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       CONTAINER PRINCIPAL
+       ==================================================================== -->
+  <main class="container-principal">
+    <!-- ================================================================
+         SEÇÃO DE ESTATÍSTICAS
+         ================================================================ -->
+    <section class="secao-estatisticas">
+      <h2 class="secao-titulo">📈 Estatísticas Gerais</h2>
+      <div class="painel-estatisticas">
+        <!-- Preenchido dinamicamente por ui.js -->
+        <div class="carregando">Carregando estatísticas...</div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO DE NOTIFICAÇÕES
+         ================================================================ -->
+    <section class="secao-notificacoes">
+      <h2 class="secao-titulo">🔔 Notificações</h2>
+      <div class="notificacoes-container">
+        <!-- Preenchido dinamicamente por ui.js -->
+        <div class="notificacao-vazia">
+          <small>Aguardando notificações...</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SEÇÃO DE PROJETOS
+         ================================================================ -->
+    <section class="secao-projetos">
+      <h2 class="secao-titulo">📋 Projetos</h2>
+      <div class="projetos-container">
+        <!-- Preenchido dinamicamente por ui.js -->
+        <div class="carregando">Carregando projetos...</div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       RODAPÉ
+       ==================================================================== -->
+  <footer class="footer">
+    <div class="footer-conteudo">
+      <p>&copy; 2026 Sistema de Monitoramento de Projetos</p>
+      <p class="footer-info">
+        <small>Dados atualizados em tempo real • API externa integrada</small>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       SCRIPTS JAVASCRIPT
+       Ordem é importante: projeto.js → api.js → app.js → ui.js
+       ==================================================================== -->
+  <script src="javascript/projeto.js"></script>
+  <script src="javascript/api.js"></script>
+  <script src="javascript/app.js"></script>
+  <script src="javascript/ui.js"></script>
+</body>
+</html>
